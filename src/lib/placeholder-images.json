@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "outdoor-background-1",
+      "description": "A sunny outdoor path",
+      "imageUrl": "https://images.unsplash.com/photo-1699109642826-a5f8a9d7ea55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxvdXRkb29yJTIwcGF0aHxlbnwwfHx8fDE3NzA1NTQxNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "outdoor path"
+    },
+    {
+      "id": "sticker-1",
+      "description": "Special Offer sticker",
+      "imageUrl": "https://placehold.co/400x200/EF5350/FFFFFF/png?text=SPECIAL+OFFER",
+      "imageHint": "offer badge"
+    },
+    {
+      "id": "big-sale-sticker",
+      "description": "Big Sale sticker",
+      "imageUrl": "https://placehold.co/400x200/EF5350/FFFFFF/png?text=BIG+SALE",
+      "imageHint": "sale badge"
+    },
+    {
+      "id": "bestselling-sticker",
+      "description": "Bestselling sticker",
+      "imageUrl": "https://placehold.co/400x200/EF5350/FFFFFF/png?text=BESTSELLING",
+      "imageHint": "bestselling badge"
+    },
+    {
+      "id": "grab-offer-sticker",
+      "description": "Grab Offer sticker",
+      "imageUrl": "https://placehold.co/400x200/EF5350/FFFFFF/png?text=GRAB+OFFER",
+      "imageHint": "offer tag"
+    },
+    {
+      "id": "new-sticker-1",
+      "description": "New Arrival sticker",
+      "imageUrl": "https://placehold.co/400x200/EF5350/FFFFFF/png?text=NEW+ARRIVAL",
+      "imageHint": "promo sticker"
+    },
+    {
+      "id": "new-sticker-2",
+      "description": "Limited Stock sticker",
+      "imageUrl": "https://placehold.co/400x200/EF5350/FFFFFF/png?text=LIMITED+STOCK",
+      "imageHint": "promo sticker"
+    },
+    {
+      "id": "new-sticker-3",
+      "description": "Hot Deal sticker",
+      "imageUrl": "https://placehold.co/400x200/EF5350/FFFFFF/png?text=HOT+DEAL",
+      "imageHint": "promo sticker"
+    },
+    {
+      "id": "new-sticker-4",
+      "description": "Sale sticker",
+      "imageUrl": "https://placehold.co/400x200/EF5350/FFFFFF/png?text=SALE",
+      "imageHint": "promo sticker"
+    }
+  ]
+}

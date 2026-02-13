@@ -1,0 +1,16 @@
+{
+  "name": "Rehanza Image Optimizer",
+  "short_name": "Rehanza Optimizer",
+  "description": "Offline Meesho image optimizer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5faff",
+  "theme_color": "#e86c8b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
